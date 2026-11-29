@@ -115,10 +115,9 @@ h1 span {
     width: 100%;
     height: auto;
     object-fit: contain;
-
-    /* Background gambar transparan */
-    background: transparent;
-
+    background-color: transparent;
+    filter: drop-shadow(0 15px 15px rgba(0, 0, 0, 0.2));
+}
     /* Bayangan mobil */
     filter: drop-shadow(
         0 20px 18px rgba(0, 0, 0, 0.45)
